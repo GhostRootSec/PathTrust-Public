@@ -10,3 +10,7 @@ It exists to share:
 - Community updates
 
 No source code is included in this repository.
+
+## Documentation
+- [PathTrust Overview](docs/PATHTRUST_OVERVIEW.md)
+
